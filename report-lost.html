@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Report a Lost Item — Campus Lost &amp; Found</title>
+  <meta name="description" content="Lost something on campus? Report it in under a minute with a photo, location and contact details.">
+  <meta name="theme-color" content="#f5f9ff">
+  <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <script src="js/app.js"></script>
+</head>
+<body class="page-report">
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container header__inner">
+      <a class="brand" href="index.html" aria-label="Campus Lost and Found home">
+        <span class="brand__mark" aria-hidden="true">
+          <i data-lucide="search"></i>
+          <span class="brand__dot"></span>
+        </span>
+        <span class="brand__name">Campus <span>Lost &amp; Found</span></span>
+      </a>
+
+      <nav class="nav" id="primary-nav" aria-label="Primary navigation">
+        <ul class="nav__list">
+          <li><a class="nav__link" href="index.html">Home</a></li>
+          <li><a class="nav__link" href="browse.html">Browse Items</a></li>
+          <li><a class="nav__link" href="report-lost.html" aria-current="page">Report Lost</a></li>
+          <li class="nav__cta"><a class="nav__link nav__link--cta" href="report-found.html"><i data-lucide="plus"></i>Report Found</a></li>
+        </ul>
+      </nav>
+
+      <div class="header__actions">
+        <button class="icon-btn" type="button" data-theme-toggle aria-label="Switch to dark mode" title="Switch to dark mode">
+          <i data-lucide="moon"></i>
+        </button>
+        <button class="icon-btn nav-toggle" type="button" data-nav-toggle aria-controls="primary-nav" aria-expanded="false" aria-label="Open menu">
+          <i data-lucide="menu" data-nav-icon></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <noscript>
+      <div class="container">
+        <p class="no-script-notice">This demo needs JavaScript enabled to publish a listing.</p>
+      </div>
+    </noscript>
+
+    <section class="page-hero" aria-labelledby="report-heading">
+      <div class="container page-hero__inner">
+        <div class="page-hero__content">
+          <span class="eyebrow"><span class="eyebrow__dot"></span>Report a lost item</span>
+          <h1 id="report-heading">Lost something? Let&rsquo;s get the word out.</h1>
+          <p class="page-hero__sub">Share a few details about what went missing. A clear photo and the last place you saw it can make all the difference.</p>
+          <span class="page-hero__meta"><i data-lucide="clock"></i>Takes about a minute &middot; No account needed</span>
+        </div>
+        <div class="page-hero__actions">
+          <a class="btn btn--secondary" href="report-found.html"><i data-lucide="package-plus"></i>Found an item instead?</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="report-section" aria-label="Report a lost item form">
+      <div class="container form-layout" data-form-layout>
+        <div class="form-card">
+          <form id="report-form" data-report-form data-type="lost" novalidate>
+            <section class="form-section" aria-labelledby="details-heading">
+              <div class="form-section__head">
+                <span class="step-chip" aria-hidden="true">1</span>
+                <div>
+                  <h2 id="details-heading">Item details</h2>
+                  <p>Start with what you lost and where you last had it.</p>
+                </div>
+              </div>
+
+              <div class="form-grid">
+                <div class="field field--full" data-field="name">
+                  <label for="item-name">Item name <span class="required" aria-hidden="true">*</span></label>
+                  <input id="item-name" name="name" type="text" maxlength="80" placeholder="e.g. Black laptop backpack" autocomplete="off" required aria-describedby="name-error">
+                  <p class="field__error" id="name-error" data-error></p>
+                </div>
+
+                <div class="field" data-field="category">
+                  <label for="item-category">Category <span class="required" aria-hidden="true">*</span></label>
+                  <div class="select-wrap">
+                    <select id="item-category" name="category" required aria-describedby="category-error">
+                      <option value="">Select a category</option>
+                      <option value="electronics">Electronics</option>
+                      <option value="documents">Documents</option>
+                      <option value="accessories">Accessories</option>
+                      <option value="books">Books</option>
+                      <option value="clothing">Clothing</option>
+                      <option value="others">Others</option>
+                    </select>
+                    <i data-lucide="chevron-down" aria-hidden="true"></i>
+                  </div>
+                  <p class="field__error" id="category-error" data-error></p>
+                </div>
+
+                <div class="field field--date" data-field="date">
+                  <label for="item-date">Date lost <span class="required" aria-hidden="true">*</span></label>
+                  <input id="item-date" name="date" type="date" required aria-describedby="date-error">
+                  <p class="field__error" id="date-error" data-error></p>
+                </div>
+
+                <div class="field field--full" data-field="location">
+                  <label for="item-location">Last seen location <span class="required" aria-hidden="true">*</span></label>
+                  <input id="item-location" name="location" type="text" list="campus-locations" maxlength="140" placeholder="e.g. Central Library, 2nd floor" autocomplete="off" required aria-describedby="location-error location-hint">
+                  <datalist id="campus-locations" data-campus-locations></datalist>
+                  <p class="field__hint" id="location-hint">Pick a campus spot or type your own.</p>
+                  <p class="field__error" id="location-error" data-error></p>
+                </div>
+
+                <div class="field field--full" data-field="description">
+                  <label for="item-description">Description <span class="required" aria-hidden="true">*</span></label>
+                  <textarea id="item-description" name="description" maxlength="500" placeholder="Color, brand, distinguishing marks, what was inside…" required aria-describedby="description-error description-hint"></textarea>
+                  <div class="field__meta">
+                    <p class="field__hint" id="description-hint">The small details are often what confirm a match.</p>
+                    <span class="char-count" data-char-count>0 / 500</span>
+                  </div>
+                  <p class="field__error" id="description-error" data-error></p>
+                </div>
+
+                <div class="field field--full" data-field="image">
+                  <label for="item-image">Item photo <span class="field__optional">Optional, but recommended</span></label>
+                  <div class="upload" data-upload>
+                    <input id="item-image" name="image" type="file" accept="image/jpeg,image/png,image/webp" hidden aria-label="Upload an item photo">
+                    <div class="upload__empty" data-upload-empty>
+                      <span class="upload__icon" aria-hidden="true"><i data-lucide="image-plus"></i></span>
+                      <div class="upload__copy">
+                        <strong>Click to upload or drag and drop</strong>
+                        <span>JPG, PNG or WebP &middot; up to 10 MB</span>
+                      </div>
+                      <button class="btn btn--secondary btn--sm upload__trigger" type="button" data-upload-trigger>
+                        <i data-lucide="upload"></i>Choose photo
+                      </button>
+                    </div>
+                    <div class="upload__preview" data-upload-preview hidden>
+                      <img data-upload-image alt="Selected item photo preview">
+                      <div class="upload__overlay">
+                        <span class="upload__filename" data-upload-filename></span>
+                        <div class="upload__buttons">
+                          <button class="btn" type="button" data-upload-replace><i data-lucide="refresh-cw"></i>Replace</button>
+                          <button class="btn" type="button" data-upload-remove><i data-lucide="trash-2"></i>Remove</button>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                  <p class="upload__error" data-upload-error role="alert"></p>
+                  <p class="field__hint">Photos are resized in your browser and stored locally for this demo.</p>
+                </div>
+              </div>
+            </section>
+
+            <section class="form-section" aria-labelledby="contact-heading">
+              <div class="form-section__head">
+                <span class="step-chip" aria-hidden="true">2</span>
+                <div>
+                  <h2 id="contact-heading">How can someone reach you?</h2>
+                  <p>These details are only revealed when a student chooses to contact you.</p>
+                </div>
+              </div>
+
+              <div class="form-grid">
+                <div class="field" data-field="contactName">
+                  <label for="contact-name">Your name <span class="required" aria-hidden="true">*</span></label>
+                  <input id="contact-name" name="contactName" type="text" maxlength="100" placeholder="Full name" autocomplete="name" required aria-describedby="contact-name-error">
+                  <p class="field__error" id="contact-name-error" data-error></p>
+                </div>
+
+                <div class="field" data-field="phone">
+                  <label for="contact-phone">Phone number <span class="required" aria-hidden="true">*</span></label>
+                  <input id="contact-phone" name="phone" type="tel" maxlength="40" placeholder="+1 (555) 000-0000" autocomplete="tel" inputmode="tel" required aria-describedby="phone-error">
+                  <p class="field__error" id="phone-error" data-error></p>
+                </div>
+
+                <div class="field field--full" data-field="email">
+                  <label for="contact-email">Email address <span class="required" aria-hidden="true">*</span></label>
+                  <input id="contact-email" name="email" type="email" maxlength="160" placeholder="you@campus.edu" autocomplete="email" required aria-describedby="email-error">
+                  <p class="field__error" id="email-error" data-error></p>
+                </div>
+
+                <div class="field field--full field--checkbox">
+                  <label class="checkbox">
+                    <input id="remember-contact" name="remember" type="checkbox" checked>
+                    <span>Save my contact details on this device for next time.</span>
+                  </label>
+                </div>
+
+                <div class="field field--full field--checkbox" data-field="consent">
+                  <label class="checkbox">
+                    <input id="confirm-accurate" name="consent" type="checkbox" required aria-describedby="consent-error">
+                    <span>I confirm these details are accurate and I&rsquo;ll follow the <strong>campus safety guidelines</strong> when arranging a handover.</span>
+                  </label>
+                  <p class="field__error" id="consent-error" data-error></p>
+                </div>
+              </div>
+            </section>
+
+            <div class="form-actions">
+              <button class="btn btn--primary btn--lg" type="submit" data-submit>
+                <i data-lucide="send"></i>Publish listing
+              </button>
+              <p class="form-note"><i data-lucide="lock"></i>Your contact details stay hidden until someone chooses to contact you. Everything is stored in this browser for the demo.</p>
+            </div>
+          </form>
+
+          <div class="success-panel" data-success-panel hidden aria-live="polite">
+            <div class="success-panel__icon"><i data-lucide="check"></i></div>
+            <span class="eyebrow">Listing published</span>
+            <h2 data-success-heading tabindex="-1">Your lost item is now on the board.</h2>
+            <p data-success-text>Keep an eye on your listing. If someone recognizes the item, your contact details will be one click away.</p>
+            <div class="success-summary" data-success-summary></div>
+            <div class="success-actions">
+              <a class="btn btn--primary" href="browse.html" data-success-link><i data-lucide="external-link"></i>View my listing</a>
+              <button class="btn btn--secondary" type="button" data-report-another><i data-lucide="plus"></i>Report another item</button>
+            </div>
+            <p class="success-note"><i data-lucide="shield-check"></i>Tip: share your listing link with friends or your class group to widen the search. Meet in a public campus spot for any handover.</p>
+          </div>
+        </div>
+
+        <aside class="form-aside" aria-label="Listing preview and tips">
+          <div class="preview-card">
+            <div class="preview-card__head">
+              <span data-preview-label>Live listing preview</span>
+              <span class="badge badge--lost" data-preview-badge>Lost</span>
+            </div>
+            <div class="preview-media" data-preview-media>
+              <div class="item-media-placeholder" role="img" aria-label="Category placeholder">
+                <i data-lucide="image"></i>
+              </div>
+            </div>
+            <div class="preview-body">
+              <span class="chip"><i data-lucide="tag"></i><span data-preview-category>Category</span></span>
+              <h3 class="is-placeholder" data-preview-name>Your item name</h3>
+              <div class="preview-meta">
+                <span><i data-lucide="map-pin"></i><span data-preview-location>Location</span></span>
+                <span><i data-lucide="calendar"></i><span data-preview-date>Date lost</span></span>
+              </div>
+            </div>
+          </div>
+
+          <div class="aside-card">
+            <h3><i data-lucide="sparkles"></i>Tips for a quick match</h3>
+            <ul class="tips-list">
+              <li><i data-lucide="check"></i>Mention unique marks, stickers or what was inside.</li>
+              <li><i data-lucide="check"></i>Use the closest campus landmark you can remember.</li>
+              <li><i data-lucide="check"></i>Check the browse page before posting in case it&rsquo;s already been found.</li>
+              <li><i data-lucide="check"></i>Add a photo &mdash; listings with photos are easier to recognize.</li>
+            </ul>
+          </div>
+
+          <div class="aside-card aside-card--blue">
+            <h3><i data-lucide="shield-check"></i>Your privacy, protected</h3>
+            <p>Email and phone details are hidden behind a contact button. Only students who reach out about this item will see them.</p>
+          </div>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <a class="brand brand--footer" href="index.html" aria-label="Campus Lost and Found home">
+            <span class="brand__mark" aria-hidden="true">
+              <i data-lucide="search"></i>
+              <span class="brand__dot"></span>
+            </span>
+            <span class="brand__name">Campus <span>Lost &amp; Found</span></span>
+          </a>
+          <p class="footer__about">A student-first lost &amp; found for campus. We connect the people who lose things with the people who find them &mdash; safely, simply and for free.</p>
+          <ul class="footer__contact">
+            <li><i data-lucide="mail"></i><a href="mailto:hello@campuslostfound.edu">hello@campuslostfound.edu</a></li>
+            <li><i data-lucide="phone"></i><a href="tel:+15550142030">+1 (555) 014-2030</a></li>
+            <li><i data-lucide="map-pin"></i><span>Student Services, Room 104<br>Campus North</span></li>
+          </ul>
+        </div>
+
+        <div class="footer__col">
+          <h3>Explore</h3>
+          <ul class="footer__links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="browse.html">Browse Items</a></li>
+            <li><a href="report-lost.html">Report Lost</a></li>
+            <li><a href="report-found.html">Report Found</a></li>
+          </ul>
+        </div>
+
+        <div class="footer__col">
+          <h3>Categories</h3>
+          <ul class="footer__links">
+            <li><a href="browse.html?category=electronics">Electronics</a></li>
+            <li><a href="browse.html?category=documents">Documents</a></li>
+            <li><a href="browse.html?category=accessories">Accessories</a></li>
+            <li><a href="browse.html?category=books">Books</a></li>
+            <li><a href="browse.html?category=clothing">Clothing</a></li>
+            <li><a href="browse.html?category=others">Others</a></li>
+          </ul>
+        </div>
+
+        <div class="footer__col">
+          <h3>Support</h3>
+          <ul class="footer__links">
+            <li><a href="index.html#how-it-works">How it works</a></li>
+            <li><a href="mailto:hello@campuslostfound.edu?subject=Listing%20issue">Report an issue</a></li>
+            <li><a href="tel:+15550149111">Campus Security</a></li>
+            <li><a href="report-lost.html">Lost an item?</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer__bottom">
+        <p>&copy; <span data-year>2026</span> Campus Lost &amp; Found. Built for the campus community.</p>
+        <button class="footer__top" type="button" data-to-top>Back to top <i data-lucide="arrow-up"></i></button>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/lucide.min.js"></script>
+  <script src="js/forms.js"></script>
+</body>
+</html>

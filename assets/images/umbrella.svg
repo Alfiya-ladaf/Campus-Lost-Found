@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Illustration of a teal umbrella with rain drops">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#E9F7F7"/>
+      <stop offset="1" stop-color="#FBFEFE"/>
+    </linearGradient>
+    <linearGradient id="canopy" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2FA9A3"/>
+      <stop offset="1" stop-color="#167B87"/>
+    </linearGradient>
+    <linearGradient id="canopy2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#4CC1B7"/>
+      <stop offset="1" stop-color="#2B9996"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <circle cx="636" cy="128" r="160" fill="#FFFFFF" opacity=".66"/>
+  <circle cx="150" cy="488" r="110" fill="#CBEDE9" opacity=".65"/>
+  <g fill="#7FC7C3" opacity=".5">
+    <circle cx="136" cy="150" r="5"/><circle cx="176" cy="118" r="3"/><circle cx="670" cy="420" r="4"/>
+    <circle cx="706" cy="458" r="3"/><circle cx="588" cy="86" r="3"/>
+  </g>
+  <ellipse cx="400" cy="508" rx="172" ry="24" fill="#16324F" opacity=".1"/>
+
+  <!-- puddle -->
+  <ellipse cx="420" cy="506" rx="150" ry="18" fill="#B7E6E2" opacity=".7"/>
+  <path d="M334 504c28-6 56-6 84 0" stroke="#E4F8F6" stroke-width="4" stroke-linecap="round" opacity=".9"/>
+
+  <!-- canopy -->
+  <path d="M190 332C192 212 285 128 400 128s208 84 210 204c-35-34-70-34-105 0-35-34-70-34-105 0-35-34-70-34-105 0-35-34-70-34-105 0Z" fill="url(#canopy)"/>
+  <path d="M295 332c2-108 52-172 105-204 53 32 103 96 105 204-35-34-70-34-105 0-35-34-70-34-105 0Z" fill="url(#canopy2)"/>
+  <path d="M190 332C192 212 285 128 400 128v204c-35-34-70-34-105 0-35-34-70-34-105 0Z" fill="#FFFFFF" opacity=".08"/>
+
+  <!-- seam lines -->
+  <path d="M295 332c0-58 18-122 55-176M505 332c0-58-18-122-55-176M400 152v180" fill="none" stroke="#DFF6F3" stroke-width="4" stroke-linecap="round" opacity=".5"/>
+  <path d="M190 332c28-26 56-26 84 0M274 332c28-26 56-26 84 0M358 332c28-26 56-26 84 0M442 332c28-26 56-26 84 0M526 332c28-26 56-26 84 0" fill="none" stroke="#0F6672" stroke-width="4" opacity=".35"/>
+
+  <!-- top tip -->
+  <path d="M400 128V80" stroke="#17324D" stroke-width="10" stroke-linecap="round"/>
+  <circle cx="400" cy="72" r="9" fill="#F7B84B"/>
+
+  <!-- shaft & handle -->
+  <path d="M400 332v118c0 34-24 54-54 54-24 0-42-16-42-36 0-16 12-28 28-28" fill="none" stroke="#17324D" stroke-width="12" stroke-linecap="round"/>
+  <path d="M400 340v110" stroke="#315A85" stroke-width="4" stroke-linecap="round" opacity=".6"/>
+
+  <!-- raindrops -->
+  <g fill="#6FB9DB">
+    <path d="M224 158c0 8-6 14-14 14s-14-6-14-14c0-9 14-24 14-24s14 15 14 24Z" opacity=".55"/>
+    <path d="M604 206c0 7-5 12-12 12s-12-5-12-12c0-8 12-21 12-21s12 13 12 21Z" opacity=".5"/>
+    <path d="M646 330c0 6-4 10-10 10s-10-4-10-10c0-7 10-18 10-18s10 11 10 18Z" opacity=".4"/>
+  </g>
+
+  <path d="M612 262l5 12 12 5-12 5-5 12-5-12-12-5 12-5z" fill="#F4B34C" opacity=".75"/>
+  <path d="M190 234l4 10 10 4-10 4-4 10-4-10-10-4 10-4z" fill="#2E7CF6" opacity=".32"/>
+</svg>

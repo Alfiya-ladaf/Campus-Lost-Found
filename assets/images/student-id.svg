@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Illustration of a student ID card on a lanyard">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#E6F0FF"/>
+      <stop offset="1" stop-color="#FBFDFF"/>
+    </linearGradient>
+    <linearGradient id="card" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#F2F8FF"/>
+    </linearGradient>
+    <linearGradient id="band" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#2E7CF6"/>
+      <stop offset="1" stop-color="#5BA0FF"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <circle cx="640" cy="122" r="166" fill="#FFFFFF" opacity=".62"/>
+  <circle cx="150" cy="492" r="110" fill="#CFE2FF" opacity=".65"/>
+  <g fill="#87B3EA" opacity=".55">
+    <circle cx="136" cy="146" r="5"/><circle cx="176" cy="114" r="3"/><circle cx="668" cy="428" r="4"/>
+    <circle cx="704" cy="466" r="3"/><circle cx="586" cy="82" r="3"/>
+  </g>
+  <ellipse cx="396" cy="526" rx="168" ry="22" fill="#16324F" opacity=".1"/>
+
+  <!-- lanyard -->
+  <path d="M344 0c2 94 32 128 56 174" fill="none" stroke="#17324D" stroke-width="18" opacity=".9"/>
+  <path d="M456 0c-2 94-32 128-56 174" fill="none" stroke="#17324D" stroke-width="18" opacity=".9"/>
+  <path d="M344 0c2 94 32 128 56 174" fill="none" stroke="#2E7CF6" stroke-width="5" stroke-dasharray="10 14" opacity=".55"/>
+  <path d="M456 0c-2 94-32 128-56 174" fill="none" stroke="#2E7CF6" stroke-width="5" stroke-dasharray="10 14" opacity=".55"/>
+
+  <!-- clip -->
+  <rect x="373" y="168" width="54" height="40" rx="12" fill="#AFC3D8"/>
+  <rect x="384" y="176" width="32" height="24" rx="7" fill="#E8F1FA"/>
+  <path d="M400 200v14" stroke="#AFC3D8" stroke-width="10" stroke-linecap="round"/>
+
+  <!-- card -->
+  <g transform="rotate(-6 400 355)">
+    <rect x="278" y="208" width="248" height="306" rx="24" fill="url(#card)" stroke="#D4E2F1" stroke-width="4"/>
+    <path d="M278 232a24 24 0 0 1 24-24h200a24 24 0 0 1 24 24v50H278Z" fill="url(#band)"/>
+    <circle cx="314" cy="254" r="14" fill="#FFFFFF" opacity=".95"/>
+    <path d="M308 250l6 6 10-11" fill="none" stroke="#2E7CF6" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M342 248h92M342 262h62" stroke="#E4F0FF" stroke-width="6" stroke-linecap="round"/>
+
+    <!-- photo -->
+    <circle cx="352" cy="344" r="42" fill="#E3EEFA"/>
+    <circle cx="352" cy="332" r="16" fill="#8DA8C4"/>
+    <path d="M323 372c4-21 15-31 29-31s25 10 29 31" fill="#8DA8C4"/>
+
+    <!-- details -->
+    <path d="M412 300h70M412 322h88M412 344h62" stroke="#17324D" stroke-width="8" stroke-linecap="round" opacity=".8"/>
+    <path d="M412 370h52M412 386h74" stroke="#A9BDD2" stroke-width="5" stroke-linecap="round"/>
+
+    <!-- barcode -->
+    <path d="M306 418v38M316 418v38M324 418v24M334 418v38M344 418v28M352 418v38M362 418v22M372 418v38M380 418v28M390 418v38M400 418v24M408 418v38M418 418v28M428 418v38M438 418v22M448 418v38M458 418v28M468 418v38M478 418v24" stroke="#17324D" stroke-width="3" opacity=".75"/>
+    <path d="M306 474h174" stroke="#D8E4F1" stroke-width="3" stroke-linecap="round"/>
+    <path d="M306 486h112" stroke="#D8E4F1" stroke-width="3" stroke-linecap="round"/>
+  </g>
+
+  <path d="M626 280l5 12 12 5-12 5-5 12-5-12-12-5 12-5z" fill="#F4B34C" opacity=".8"/>
+  <path d="M188 320l4 10 10 4-10 4-4 10-4-10-10-4 10-4z" fill="#2E7CF6" opacity=".35"/>
+</svg>

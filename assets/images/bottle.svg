@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Illustration of a blue reusable water bottle">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#E8F4FF"/>
+      <stop offset="1" stop-color="#FBFEFF"/>
+    </linearGradient>
+    <linearGradient id="bottle" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#62B4F7"/>
+      <stop offset=".5" stop-color="#3D93EA"/>
+      <stop offset="1" stop-color="#2375CB"/>
+    </linearGradient>
+    <linearGradient id="water" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#BDEBFF"/>
+      <stop offset="1" stop-color="#7CCEF7"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <circle cx="630" cy="132" r="162" fill="#FFFFFF" opacity=".65"/>
+  <circle cx="156" cy="488" r="112" fill="#CFEBFF" opacity=".7"/>
+  <g fill="#80BCEB" opacity=".5">
+    <circle cx="140" cy="148" r="5"/><circle cx="180" cy="116" r="3"/><circle cx="666" cy="416" r="4"/>
+    <circle cx="702" cy="454" r="3"/><circle cx="588" cy="84" r="3"/>
+  </g>
+  <ellipse cx="400" cy="524" rx="126" ry="22" fill="#16324F" opacity=".1"/>
+
+  <!-- bottle body -->
+  <path d="M340 208h120c18 0 32 14 32 32v240c0 30-24 54-54 54h-76c-30 0-54-24-54-54V240c0-18 14-32 32-32Z" fill="url(#bottle)"/>
+  <path d="M354 220h40v246c0 16-9 26-22 26s-18-10-18-26V220Z" fill="#FFFFFF" opacity=".22"/>
+
+  <!-- water fill -->
+  <path d="M326 356h148v118c0 27-20 46-46 46h-56c-26 0-46-19-46-46V356Z" fill="url(#water)" opacity=".5"/>
+  <path d="M326 374c22-12 42 12 66 0s42-12 62 0 20 0 20 0" fill="none" stroke="#E7FBFF" stroke-width="5" stroke-linecap="round" opacity=".8"/>
+
+  <!-- label -->
+  <rect x="318" y="302" width="164" height="92" rx="16" fill="#F7FCFF" opacity=".96"/>
+  <circle cx="356" cy="348" r="18" fill="#DFF2FF" stroke="#9ED4F7" stroke-width="3"/>
+  <path d="M350 348c3-9 10-11 14-6s0 12-8 12" fill="none" stroke="#2E7CF6" stroke-width="3.5" stroke-linecap="round"/>
+  <path d="M386 332h68M386 348h48M386 364h58" stroke="#7CA9CE" stroke-width="5" stroke-linecap="round"/>
+  <path d="M386 378h34" stroke="#C2DDF0" stroke-width="4" stroke-linecap="round"/>
+
+  <!-- measurement marks -->
+  <g stroke="#E9F6FF" stroke-width="4" stroke-linecap="round" opacity=".75">
+    <path d="M440 230h18"/>
+    <path d="M432 252h26"/>
+    <path d="M440 274h18"/>
+    <path d="M432 296h26"/>
+  </g>
+
+  <!-- neck & cap -->
+  <rect x="358" y="178" width="84" height="36" rx="12" fill="#1C4F82"/>
+  <rect x="346" y="122" width="108" height="66" rx="20" fill="#17324D"/>
+  <rect x="362" y="136" width="76" height="12" rx="6" fill="#3E658C" opacity=".9"/>
+  <path d="M454 144c25-24 54-8 48 18-4 17-21 24-31 14" fill="none" stroke="#17324D" stroke-width="12" stroke-linecap="round"/>
+  <path d="M454 144c25-24 54-8 48 18-4 17-21 24-31 14" fill="none" stroke="#2E7CF6" stroke-width="4" stroke-linecap="round" opacity=".5"/>
+
+  <!-- strap -->
+  <path d="M396 238c0 36-8 60-20 78" fill="none" stroke="#F2785C" stroke-width="6" stroke-linecap="round"/>
+  <rect x="366" y="308" width="20" height="26" rx="7" fill="#F2785C"/>
+
+  <path d="M616 304l5 12 12 5-12 5-5 12-5-12-12-5 12-5z" fill="#F4B34C" opacity=".8"/>
+  <path d="M190 300l4 10 10 4-10 4-4 10-4-10-10-4 10-4z" fill="#2E7CF6" opacity=".35"/>
+</svg>

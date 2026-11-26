@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Illustration of white wireless earbuds and a charging case">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#EDF5FF"/>
+      <stop offset="1" stop-color="#FCFEFF"/>
+    </linearGradient>
+    <linearGradient id="case" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#EDF4FD"/>
+    </linearGradient>
+    <linearGradient id="bud" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#E8F1FB"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <circle cx="405" cy="292" r="228" fill="#FFFFFF" opacity=".55"/>
+  <circle cx="678" cy="112" r="96" fill="#D6E9FF" opacity=".65"/>
+  <circle cx="118" cy="474" r="84" fill="#DDEBFF" opacity=".7"/>
+  <g fill="#8CB8EE" opacity=".6">
+    <circle cx="150" cy="170" r="5"/><circle cx="190" cy="140" r="3"/><circle cx="665" cy="405" r="4"/>
+    <circle cx="700" cy="446" r="3"/><circle cx="580" cy="95" r="3"/>
+  </g>
+  <ellipse cx="446" cy="478" rx="166" ry="25" fill="#16324F" opacity=".1"/>
+
+  <!-- charging case -->
+  <g>
+    <rect x="342" y="290" width="208" height="174" rx="58" fill="url(#case)" stroke="#CBDBEE" stroke-width="5"/>
+    <path d="M342 372h208" stroke="#D5E3F3" stroke-width="5"/>
+    <path d="M388 290v-12c0-14 12-24 26-24h64c14 0 26 10 26 24v12" fill="none" stroke="#D5E3F3" stroke-width="5" stroke-linecap="round"/>
+    <circle cx="446" cy="415" r="7" fill="#58C895"/>
+    <circle cx="446" cy="415" r="14" fill="#58C895" opacity=".14"/>
+    <path d="M475 456h30" stroke="#DCE8F7" stroke-width="5" stroke-linecap="round"/>
+  </g>
+
+  <!-- left earbud -->
+  <g transform="rotate(-12 283 333)">
+    <path d="M266 276c0-25 18-45 41-45s41 20 41 45c0 22-14 38-33 43l-7 84c-1 13-10 22-22 22s-21-9-22-22l-7-84c-18-6-31-21-31-43Z" fill="url(#bud)" stroke="#CBDBEE" stroke-width="5"/>
+    <ellipse cx="307" cy="306" rx="19" ry="22" fill="#DCE8F5"/>
+    <circle cx="307" cy="300" r="5" fill="#7E9AB8"/>
+    <circle cx="307" cy="311" r="2.5" fill="#7E9AB8"/>
+    <path d="M284 375l11 2" stroke="#C7D8EA" stroke-width="4" stroke-linecap="round"/>
+  </g>
+
+  <!-- lid detail -->
+  <path d="M370 318h44" stroke="#E1EBF6" stroke-width="5" stroke-linecap="round"/>
+  <path d="M406 290v-8" stroke="#D5E3F3" stroke-width="5" stroke-linecap="round"/>
+
+  <g fill="#F4B34C">
+    <path d="M625 205l5 13 13 5-13 5-5 13-5-13-13-5 13-5z" opacity=".85"/>
+    <circle cx="663" cy="258" r="4" opacity=".6"/>
+  </g>
+  <path d="M188 300l4 11 11 4-11 4-4 11-4-11-11-4 11-4z" fill="#2E7CF6" opacity=".4"/>
+  <path d="M590 470c24-16 45-9 55 4" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" opacity=".9"/>
+</svg>

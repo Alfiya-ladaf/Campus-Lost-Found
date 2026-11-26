@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Item details — Campus Lost &amp; Found</title>
+  <meta name="description" content="View full details for a campus lost or found item, check safety tips, and contact the reporter safely.">
+  <meta name="theme-color" content="#f5f9ff">
+  <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <script src="js/app.js"></script>
+</head>
+<body class="page-details">
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container header__inner">
+      <a class="brand" href="index.html" aria-label="Campus Lost and Found home">
+        <span class="brand__mark" aria-hidden="true">
+          <i data-lucide="search"></i>
+          <span class="brand__dot"></span>
+        </span>
+        <span class="brand__name">Campus <span>Lost &amp; Found</span></span>
+      </a>
+
+      <nav class="nav" id="primary-nav" aria-label="Primary navigation">
+        <ul class="nav__list">
+          <li><a class="nav__link" href="index.html">Home</a></li>
+          <li><a class="nav__link" href="browse.html" aria-current="page">Browse Items</a></li>
+          <li><a class="nav__link" href="report-lost.html">Report Lost</a></li>
+          <li class="nav__cta"><a class="nav__link nav__link--cta" href="report-found.html"><i data-lucide="plus"></i>Report Found</a></li>
+        </ul>
+      </nav>
+
+      <div class="header__actions">
+        <button class="icon-btn" type="button" data-theme-toggle aria-label="Switch to dark mode" title="Switch to dark mode">
+          <i data-lucide="moon"></i>
+        </button>
+        <button class="icon-btn nav-toggle" type="button" data-nav-toggle aria-controls="primary-nav" aria-expanded="false" aria-label="Open menu">
+          <i data-lucide="menu" data-nav-icon></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <noscript>
+      <div class="container">
+        <p class="no-script-notice">This demo needs JavaScript enabled to load item details and contact options.</p>
+      </div>
+    </noscript>
+
+    <div class="container detail-page" data-details-root></div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <a class="brand brand--footer" href="index.html" aria-label="Campus Lost and Found home">
+            <span class="brand__mark" aria-hidden="true">
+              <i data-lucide="search"></i>
+              <span class="brand__dot"></span>
+            </span>
+            <span class="brand__name">Campus <span>Lost &amp; Found</span></span>
+          </a>
+          <p class="footer__about">A student-first lost &amp; found for campus. We connect the people who lose things with the people who find them &mdash; safely, simply and for free.</p>
+          <ul class="footer__contact">
+            <li><i data-lucide="mail"></i><a href="mailto:hello@campuslostfound.edu">hello@campuslostfound.edu</a></li>
+            <li><i data-lucide="phone"></i><a href="tel:+15550142030">+1 (555) 014-2030</a></li>
+            <li><i data-lucide="map-pin"></i><span>Student Services, Room 104<br>Campus North</span></li>
+          </ul>
+        </div>
+
+        <div class="footer__col">
+          <h3>Explore</h3>
+          <ul class="footer__links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="browse.html">Browse Items</a></li>
+            <li><a href="report-lost.html">Report Lost</a></li>
+            <li><a href="report-found.html">Report Found</a></li>
+          </ul>
+        </div>
+
+        <div class="footer__col">
+          <h3>Categories</h3>
+          <ul class="footer__links">
+            <li><a href="browse.html?category=electronics">Electronics</a></li>
+            <li><a href="browse.html?category=documents">Documents</a></li>
+            <li><a href="browse.html?category=accessories">Accessories</a></li>
+            <li><a href="browse.html?category=books">Books</a></li>
+            <li><a href="browse.html?category=clothing">Clothing</a></li>
+            <li><a href="browse.html?category=others">Others</a></li>
+          </ul>
+        </div>
+
+        <div class="footer__col">
+          <h3>Support</h3>
+          <ul class="footer__links">
+            <li><a href="index.html#how-it-works">How it works</a></li>
+            <li><a href="mailto:hello@campuslostfound.edu?subject=Listing%20issue">Report an issue</a></li>
+            <li><a href="tel:+15550149111">Campus Security</a></li>
+            <li><a href="report-lost.html">Lost an item?</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer__bottom">
+        <p>&copy; <span data-year>2026</span> Campus Lost &amp; Found. Built for the campus community.</p>
+        <button class="footer__top" type="button" data-to-top>Back to top <i data-lucide="arrow-up"></i></button>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/lucide.min.js"></script>
+  <script src="js/details.js"></script>
+</body>
+</html>
